@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events & Workshops - Bean Boutique</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="image/cafe.png" alt="cafe"> 
+                <h1>Bean Boutique</h1>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="coffee-selection.html" class="nav-link">Coffee Selection</a></li>
+                <li><a href="brewing-equipment.html" class="nav-link">Brewing Equipment</a></li>
+                <li><a href="events-workshops.html" class="nav-link active">Events & Workshops</a></li>
+                <li><a href="special-offers.html" class="nav-link">Special Offers</a></li>
+                <li><a href="shopping-cart.html" class="nav-link cart-nav">
+                  <span class="cart-icon-wrapper">
+                    🛒
+                    <span class="cart-badge"></span>
+                  </span>
+                </a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Page Title -->
+            <section class="page-title">
+                <h1>Events & Workshops</h1>
+                <p>Join our community and expand your coffee knowledge with expert-led sessions</p>
+            </section>
+
+            <!-- Tasting Sessions -->
+            <section class="events-section">
+                <h2>Coffee Tasting Sessions</h2>
+                <div class="events-grid">
+                    <div class="event-card-large">
+                        <div class="event-header">
+                            <h3>Coffee Tasting Master Class</h3>
+                            <span class="event-badge">Tasting Session</span>
+                        </div>
+                        <div class="event-details">
+                            <p class="event-date">📅 February 15, 2026 | 2:00 PM - 4:00 PM</p>
+                            <p class="event-location">📍 Bean Boutique Main Store</p>
+                            <p class="event-capacity">👥 Limited to 15 participants</p>
+                            <p class="event-price">💰 $45 per person</p>
+                            
+                            <p class="event-description">
+                                Discover the art of coffee tasting! Learn to identify flavor profiles, origin characteristics, and develop your palate with our expert roasters. We'll taste 5 different single-origin coffees from around the world.
+                            </p>
+
+                            <div class="event-includes">
+                                <strong>What's Included:</strong>
+                                <ul>
+                                    <li>5 single-origin coffee samples</li>
+                                    <li>Professional tasting guide</li>
+                                    <li>Coffee flavor wheel</li>
+                                    <li>Free 1/2 lb coffee bag</li>
+                                    <li>Certificate of completion</li>
+                                </ul>
+                            </div>
+
+                            <button class="btn register-btn" data-event="Coffee Tasting Master Class">Register for Event</button>
+                        </div>
+                    </div>
+
+                    <div class="event-card-large">
+                        <div class="event-header">
+                            <h3>Origins & Cultures Coffee Talk</h3>
+                            <span class="event-badge">Tasting Session</span>
+                        </div>
+                        <div class="event-details">
+                            <p class="event-date">📅 March 8, 2026 | 6:00 PM - 7:30 PM</p>
+                            <p class="event-location">📍 Bean Boutique Main Store</p>
+                            <p class="event-capacity">👥 Limited to 20 participants</p>
+                            <p class="event-price">💰 $35 per person</p>
+                            
+                            <p class="event-description">
+                                Explore the fascinating stories behind our coffee. Learn about the farmers, farming methods, and cultures from coffee-producing regions. A cultural journey through coffee!
+                            </p>
+
+                            <div class="event-includes">
+                                <strong>What's Included:</strong>
+                                <ul>
+                                    <li>Interactive presentation</li>
+                                    <li>Coffee from 3 different countries</li>
+                                    <li>Regional snacks pairing</li>
+                                    <li>Q&A with guest roasters</li>
+                                    <li>15% discount voucher</li>
+                                </ul>
+                            </div>
+
+                            <button class="btn register-btn" data-event="Origins & Cultures Coffee Talk">Register for Event</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Brewing Workshops -->
+            <section class="events-section">
+                <h2>Brewing Workshops</h2>
+                <div class="events-grid">
+                    <div class="event-card-large">
+                        <div class="event-header">
+                            <h3>Home Brewing Workshop</h3>
+                            <span class="event-badge">Workshop</span>
+                        </div>
+                        <div class="event-details">
+                            <p class="event-date">📅 February 22, 2026 | 10:00 AM - 12:00 PM</p>
+                            <p class="event-location">📍 Bean Boutique Main Store</p>
+                            <p class="event-capacity">👥 Limited to 12 participants</p>
+                            <p class="event-price">💰 $55 per person</p>
+                            
+                            <p class="event-description">
+                                Master various brewing techniques with our expert baristas! Learn pour over, French press, AeroPress, and Moka pot methods. Hands-on practice included.
+                            </p>
+
+                            <div class="event-includes">
+                                <strong>What's Included:</strong>
+                                <ul>
+                                    <li>Training on 4 brewing methods</li>
+                                    <li>Hands-on practice</li>
+                                    <li>Premium coffee samples</li>
+                                    <li>Brewing equipment guide</li>
+                                    <li>Take-home brewing tips</li>
+                                </ul>
+                            </div>
+
+                            <button class="btn register-btn" data-event="Home Brewing Workshop">Register for Event</button>
+                        </div>
+                    </div>
+
+                    <div class="event-card-large">
+                        <div class="event-header">
+                            <h3>Espresso Making Masterclass</h3>
+                            <span class="event-badge">Workshop</span>
+                        </div>
+                        <div class="event-details">
+                            <p class="event-date">📅 March 1, 2026 | 4:00 PM - 6:00 PM</p>
+                            <p class="event-location">📍 Bean Boutique Main Store</p>
+                            <p class="event-capacity">👥 Limited to 10 participants</p>
+                            <p class="event-price">💰 $75 per person</p>
+                            
+                            <p class="event-description">
+                                Become a home barista! Learn espresso machine operation, grind adjustment, tamping, and milk steaming. Create your perfect cappuccino.
+                            </p>
+
+                            <div class="event-includes">
+                                <strong>What's Included:</strong>
+                                <ul>
+                                    <li>Espresso machine training</li>
+                                    <li>Milk steaming technique</li>
+                                    <li>Latte art basics</li>
+                                    <li>Troubleshooting guide</li>
+                                    <li>Equipment discount coupon</li>
+                                </ul>
+                            </div>
+
+                            <button class="btn register-btn" data-event="Espresso Making Masterclass">Register for Event</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Meet & Greet Events -->
+            <section class="events-section">
+                <h2>Special Events</h2>
+                <div class="events-grid">
+                    <div class="event-card-large">
+                        <div class="event-header">
+                            <h3>Meet the Roasters</h3>
+                            <span class="event-badge">Special Event</span>
+                        </div>
+                        <div class="event-details">
+                            <p class="event-date">📅 February 28, 2026 | 5:00 PM - 7:00 PM</p>
+                            <p class="event-location">📍 Bean Boutique Main Store</p>
+                            <p class="event-capacity">👥 Open to all</p>
+                            <p class="event-price">💰 FREE (RSVP required)</p>
+                            
+                            <p class="event-description">
+                                Enjoy an intimate evening with our master roasters! Chat about roasting techniques, new origins, and exclusive preview of upcoming releases.
+                            </p>
+
+                            <div class="event-includes">
+                                <strong>What's Included:</strong>
+                                <ul>
+                                    <li>Meet & greet with roasters</li>
+                                    <li>Coffee samples & light snacks</li>
+                                    <li>Q&A session</li>
+                                    <li>Special edition purchase opportunity</li>
+                                    <li>Network with coffee enthusiasts</li>
+                                </ul>
+                            </div>
+
+                            <button class="btn register-btn" data-event="Meet the Roasters">Register for Event</button>
+                        </div>
+                    </div>
+
+                    <div class="event-card-large">
+                        <div class="event-header">
+                            <h3>Coffee Community Meetup</h3>
+                            <span class="event-badge">Special Event</span>
+                        </div>
+                        <div class="event-details">
+                            <p class="event-date">📅 March 15, 2026 | 3:00 PM - 5:00 PM</p>
+                            <p class="event-location">📍 Bean Boutique Main Store</p>
+                            <p class="event-capacity">👥 Open to all</p>
+                            <p class="event-price">💰 FREE (RSVP required)</p>
+                            
+                            <p class="event-description">
+                                Connect with fellow coffee lovers! Share brewing tips, swap coffee reviews, and build friendships with local coffee enthusiasts.
+                            </p>
+
+                            <div class="event-includes">
+                                <strong>What's Included:</strong>
+                                <ul>
+                                    <li>Social networking opportunity</li>
+                                    <li>Coffee & refreshments</li>
+                                    <li>Member discussion groups</li>
+                                    <li>Exclusive member discount</li>
+                                    <li>Monthly raffle entry</li>
+                                </ul>
+                            </div>
+
+                            <button class="btn register-btn" data-event="Coffee Community Meetup">Register for Event</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Registration Form Modal -->
+            <section class="registration-section">
+                <h2>Event Registration</h2>
+                <p class="title">Sign up for an event by filling out the form below. Confirmation will be sent to your email.</p>
+                
+                <form id="eventRegistrationForm" class="registration-form">
+                    <div class="form-group">
+                        <label for="eventName">Select Event *</label>
+                        <select id="eventName" name="eventName" required>
+                            <option value="">-- Choose an event --</option>
+                            <option value="Coffee Tasting Master Class">Coffee Tasting Master Class</option>
+                            <option value="Origins & Cultures Coffee Talk">Origins & Cultures Coffee Talk</option>
+                            <option value="Home Brewing Workshop">Home Brewing Workshop</option>
+                            <option value="Espresso Making Masterclass">Espresso Making Masterclass</option>
+                            <option value="Meet the Roasters">Meet the Roasters</option>
+                            <option value="Coffee Community Meetup">Coffee Community Meetup</option>
+                        </select>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">First Name *</label>
+                            <input type="text" id="firstName" name="firstName" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="lastName">Last Name *</label>
+                            <input type="text" id="lastName" name="lastName" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="guests">Number of Guests *</label>
+                        <input type="number" id="guests" name="guests" min="1" max="5" value="1" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="experience">Coffee Experience Level</label>
+                        <select id="experience" name="experience">
+                            <option value="beginner">Beginner</option>
+                            <option value="intermediate">Intermediate</option>
+                            <option value="advanced">Advanced</option>
+                            <option value="professional">Professional</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Additional Comments</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Tell us about your interests or dietary restrictions..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-large">Submit Registration</button>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About Bean Boutique</h3>
+                    <p>Your trusted source for premium coffee beans and brewing equipment since 2020.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="coffee-selection.html">Coffee Selection</a></li>
+                        <li><a href="brewing-equipment.html">Equipment</a></li>
+                        <li><a href="events-workshops.html">Events</a></li>
+                        <li><a href="special-offers.html">Special Offers</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Connect With Us</h3>
+                    <div class="social-links">
+                        <a href="#" target="_blank">Facebook</a>
+                        <a href="#" target="_blank">Instagram</a>
+                        <a href="#" target="_blank">Twitter</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li>📞 (555) 123-4567</li>
+                        <li>📧 events@beanboutique.com</li>
+                        <li>📍 123 Coffee Street</li>
+                        <li>Open Daily 7am - 7pm</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Bean Boutique. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/events-workshops.js"></script>
+
+</body>
+</html>

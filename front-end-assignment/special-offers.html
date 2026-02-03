@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Special Offers & Subscriptions - Bean Boutique</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="image/cafe.png" alt="cafe"> 
+                <h1>Bean Boutique</h1>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="coffee-selection.html" class="nav-link">Coffee Selection</a></li>
+                <li><a href="brewing-equipment.html" class="nav-link">Brewing Equipment</a></li>
+                <li><a href="events-workshops.html" class="nav-link">Events & Workshops</a></li>
+                <li><a href="special-offers.html" class="nav-link active">Special Offers</a></li>
+                <li><a href="shopping-cart.html" class="nav-link cart-nav">
+                  <span class="cart-icon-wrapper">
+                    🛒
+                    <span class="cart-badge"></span>
+                  </span>
+                </a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Page Title -->
+            <section class="page-title">
+                <h1>Special Offers & Subscriptions</h1>
+                <p>Exclusive deals and convenient recurring delivery options</p>
+            </section>
+
+            <!-- Limited Time Offers -->
+            <section class="offers-section">
+                <h2>Limited Time Promotions</h2>
+                <div class="offers-grid">
+                    <div class="offer-card featured">
+                        <div class="offer-badge">Limited Time</div>
+                        <h3>Buy 2, Get 15% Off</h3>
+                        <p class="offer-description">Purchase any 2 bags of coffee and receive 15% off your entire order</p>
+                        <p class="offer-details">Valid on single-origin coffees only. Excludes blends and promotional items.</p>
+                        <button class="btn" onclick="applyOffer('BUY2GET15')">Apply Code: BUY2GET15</button>
+                    </div>
+
+                    <div class="offer-card featured">
+                        <div class="offer-badge">Ending Soon</div>
+                        <h3>Free Shipping on Orders Over $50</h3>
+                        <p class="offer-description">Get free shipping when you spend $50 or more</p>
+                        <p class="offer-details">Applies to Continental US orders. Excludes international shipping.</p>
+                        <button class="btn" onclick="applyOffer('FREESHIP50')">Apply Code: FREESHIP50</button>
+                    </div>
+
+                    <div class="offer-card featured">
+                        <div class="offer-badge">New Offer</div>
+                        <h3>Equipment Bundle Deal</h3>
+                        <p class="offer-description">Buy any brewing equipment + coffee and save 20%</p>
+                        <p class="offer-details">Perfect starter package or gift. Coffee choice is yours.</p>
+                        <button class="btn" onclick="applyOffer('EQUIPBUND20')">Apply Code: EQUIPBUND20</button>
+                    </div>
+
+                    <div class="offer-card">
+                        <div class="offer-badge">Seasonal</div>
+                        <h3>Student Discount</h3>
+                        <p class="offer-description">10% off with valid student ID</p>
+                        <p class="offer-details">Show your student ID in-store or upload digital copy at checkout</p>
+                        <button class="btn" onclick="applyOffer('STUDENT10')">Apply Code: STUDENT10</button>
+                    </div>
+
+                    <div class="offer-card">
+                        <div class="offer-badge">Member Exclusive</div>
+                        <h3>Birthday Month Special</h3>
+                        <p class="offer-description">Get $10 off your purchase during your birthday month</p>
+                        <p class="offer-details">Join our email list to receive your special birthday discount</p>
+                        <button class="btn" onclick="applyOffer('BIRTHDAY10')">Learn More</button>
+                    </div>
+
+                    <div class="offer-card">
+                        <div class="offer-badge">Weekly Deal</div>
+                        <h3>Seasonal Reserve Special</h3>
+                        <p class="offer-description">Get rotating seasonal coffees at 15% discount</p>
+                        <p class="offer-details">Limited quantity. Subscribe to be notified of new releases.</p>
+                        <button class="btn" onclick="applyOffer('SEASONAL15')">Subscribe Now</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Subscription Plans -->
+            <section class="subscription-section">
+                <h2>Coffee Subscription Plans</h2>
+                <p class="section-intro">Convenient monthly delivery of freshly roasted coffee. Cancel anytime!</p>
+
+                <div class="subscription-comparison">
+                    <!-- Basic Plan -->
+                    <div class="subscription-card">
+                        <div class="plan-header">
+                            <h3>Coffee Lover</h3>
+                            <p class="plan-price">$35<span>/month</span></p>
+                        </div>
+
+                        <div class="plan-features">
+                            <h4>What You Get:</h4>
+                            <ul>
+                                <li>✓ 2 lbs of coffee per month</li>
+                                <li>✓ 1 single-origin selection</li>
+                                <li>✓ 1 blend or specialty coffee</li>
+                                <li>✓ Monthly tasting notes guide</li>
+                                <li>✓ Free shipping to US</li>
+                                <li>✓ Access to member-only sales</li>
+                                <li>✓ Pause or cancel anytime</li>
+                            </ul>
+                        </div>
+
+                        <div class="plan-details">
+                            <p><strong>Perfect For:</strong> Coffee enthusiasts who want variety and convenience</p>
+                            <p><strong>Roast Options:</strong> Light, Medium, or Dark</p>
+                            <p><strong>Delivery:</strong> First of each month</p>
+                        </div>
+
+                        <button class="btn btn-large subscribe-btn" data-plan="Coffee Lover - $35/month">Subscribe Now</button>
+                    </div>
+
+                    <!-- Standard Plan -->
+                    <div class="subscription-card featured">
+                        <div class="bestseller-badge">MOST POPULAR</div>
+                        <div class="plan-header">
+                            <h3>Coffee Connoisseur</h3>
+                            <p class="plan-price">$65<span>/month</span></p>
+                            <p class="plan-savings">Save $10/month vs. single purchases</p>
+                        </div>
+
+                        <div class="plan-features">
+                            <h4>What You Get:</h4>
+                            <ul>
+                                <li>✓ 4 lbs of coffee per month</li>
+                                <li>✓ 2 single-origin selections</li>
+                                <li>✓ 1 premium/limited edition option</li>
+                                <li>✓ 1 specialty blend</li>
+                                <li>✓ Detailed origin stories</li>
+                                <li>✓ Brewing guide for each coffee</li>
+                                <li>✓ Priority customer support</li>
+                                <li>✓ 15% discount on add-ons</li>
+                                <li>✓ Early access to new releases</li>
+                            </ul>
+                        </div>
+
+                        <div class="plan-details">
+                            <p><strong>Perfect For:</strong> Serious coffee lovers who want premium options</p>
+                            <p><strong>Roast Mix:</strong> Customizable blend</p>
+                            <p><strong>Delivery:</strong> First of each month</p>
+                        </div>
+
+                        <button class="btn btn-large subscribe-btn" data-plan="Coffee Connoisseur - $65/month">Subscribe Now</button>
+                    </div>
+
+                    <!-- Premium Plan -->
+                    <div class="subscription-card">
+                        <div class="plan-header">
+                            <h3>Roaster's Club</h3>
+                            <p class="plan-price">$125<span>/month</span></p>
+                        </div>
+
+                        <div class="plan-features">
+                            <h4>What You Get:</h4>
+                            <ul>
+                                <li>✓ 8 lbs of coffee per month</li>
+                                <li>✓ 4 premium single-origins</li>
+                                <li>✓ Exclusive limited edition lots</li>
+                                <li>✓ VIP roaster access</li>
+                                <li>✓ Monthly virtual tasting calls</li>
+                                <li>✓ Personalized coffee consulting</li>
+                                <li>✓ Priority worldwide shipping</li>
+                                <li>✓ 25% discount on equipment</li>
+                                <li>✓ Exclusive event invitations</li>
+                                <li>✓ Custom roast requests available</li>
+                            </ul>
+                        </div>
+
+                        <div class="plan-details">
+                            <p><strong>Perfect For:</strong> Coffee professionals and passionate enthusiasts</p>
+                            <p><strong>Roast Selection:</strong> Full customization available</p>
+                            <p><strong>Delivery:</strong> First & 15th of each month</p>
+                        </div>
+
+                        <button class="btn btn-large subscribe-btn" data-plan="Roaster's Club - $125/month">Subscribe Now</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Subscription Benefits -->
+            <section class="subscription-benefits">
+                <h2>Why Subscribe?</h2>
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <h4>💰 Save Money</h4>
+                        <p>Subscriptions offer 10-25% savings compared to purchasing individually</p>
+                    </div>
+                    <div class="benefit-card">
+                        <h4>📅 Never Run Out</h4>
+                        <p>Fresh coffee automatically delivered each month. Never forget to order!</p>
+                    </div>
+                    <div class="benefit-card">
+                        <h4>🎁 Exclusive Access</h4>
+                        <p>Get first access to limited editions and special releases</p>
+                    </div>
+                    <div class="benefit-card">
+                        <h4>🔄 Flexible Control</h4>
+                        <p>Pause, skip, or adjust your subscription anytime. No penalties!</p>
+                    </div>
+                    <div class="benefit-card">
+                        <h4>🌍 Worldwide Shipping</h4>
+                        <p>Premium international shipping available for all subscription plans</p>
+                    </div>
+                    <div class="benefit-card">
+                        <h4>📚 Expert Knowledge</h4>
+                        <p>Receive detailed tasting notes and brewing guides with each shipment</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FAQ Section -->
+            <section class="faq-section">
+                <h2>Subscription FAQ</h2>
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <h4>Can I customize my subscription?</h4>
+                        <p>Absolutely! Choose your roast preferences, frequency, and coffee selections. Update anytime from your account.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>Can I pause my subscription?</h4>
+                        <p>Yes! Pause for up to 3 months without losing your benefits. No cancellation needed.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>When will my coffee be delivered?</h4>
+                        <p>Coffee ships on the 1st (and 15th for Roaster's Club) each month. Delivery typically takes 3-5 business days.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>What if I don't like a coffee?</h4>
+                        <p>We offer a satisfaction guarantee. Contact us within 30 days and we'll send a replacement or refund.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>How do I cancel?</h4>
+                        <p>Cancel anytime from your account settings or contact us. No questions asked, no penalties.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>Do you offer gift subscriptions?</h4>
+                        <p>Yes! Gift subscriptions available for 3, 6, or 12 months. Perfect for coffee-loving friends!</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CTA Section -->
+            <section class="cta-section">
+                <h3>Ready to Join the Coffee Club?</h3>
+                <p>Start your subscription today and get 10% off your first shipment!</p>
+                <button class="btn btn-large" onclick="startSubscription()">Select a Plan</button>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About Bean Boutique</h3>
+                    <p>Your trusted source for premium coffee beans and brewing equipment since 2020.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="coffee-selection.html">Coffee Selection</a></li>
+                        <li><a href="brewing-equipment.html">Equipment</a></li>
+                        <li><a href="events-workshops.html">Events</a></li>
+                        <li><a href="special-offers.html">Special Offers</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="#">Subscription Help</a></li>
+                        <li><a href="#">Returns & Refunds</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Connect With Us</h3>
+                    <div class="social-links">
+                        <a href="#" target="_blank">Facebook</a>
+                        <a href="#" target="_blank">Instagram</a>
+                        <a href="#" target="_blank">Twitter</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Bean Boutique. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="js/script.js"></script>
+    <script src="js/special-offers.js"></script>
+</body>
+</html>

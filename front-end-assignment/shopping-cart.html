@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - Bean Boutique</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="image/cafe.png" alt="cafe"> 
+                <h1>Bean Boutique</h1>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="coffee-selection.html" class="nav-link">Coffee Selection</a></li>
+                <li><a href="brewing-equipment.html" class="nav-link">Brewing Equipment</a></li>
+                <li><a href="events-workshops.html" class="nav-link">Events & Workshops</a></li>
+                <li><a href="special-offers.html" class="nav-link">Special Offers</a></li>
+                <li><a href="shopping-cart.html" class="nav-link active cart-nav">
+                  <span class="cart-icon-wrapper">
+                    🛒
+                    <span class="cart-badge"></span>
+                  </span>
+                </a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Page Title -->
+            <section class="page-title">
+                <h1>Shopping Cart</h1>
+                <p>Review your items and proceed to checkout</p>
+            </section>
+
+            <!-- Cart Content -->
+            <section class="cart-section">
+                <div id="cartEmpty" class="empty-cart">
+                    <h3>Your cart is empty</h3>
+                    <p>Start shopping to add items to your cart.</p>
+                    <a href="coffee-selection.html" class="btn">Browse Coffee Selection</a>
+                </div>
+
+                <div id="cartFull" class="cart-full" style="display: none;">
+                    <div class="cart-items-container">
+                        <h2>Items in Cart</h2>
+                        <div class="cart-table-header">
+                            <div class="col-product">Product</div>
+                            <div class="col-price">Price</div>
+                            <div class="col-quantity">Quantity</div>
+                            <div class="col-total">Total</div>
+                            <div class="col-remove">Action</div>
+                        </div>
+                        <div id="cartItems" class="cart-items-list"></div>
+                    </div>
+
+                    <div class="cart-summary">
+                        <h3>Order Summary</h3>
+                        <div class="summary-row">
+                            <span>Subtotal:</span>
+                            <span id="subtotal">$0.00</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Shipping:</span>
+                            <span id="shipping">FREE</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Tax (estimated):</span>
+                            <span id="tax">$0.00</span>
+                        </div>
+                        <div class="summary-row total">
+                            <span>Total:</span>
+                            <span id="total">$0.00</span>
+                        </div>
+
+                        <div class="promo-code">
+                            <input type="text" id="promoInput" placeholder="Enter promo code">
+                            <button class="btn" onclick="applyPromo()">Apply</button>
+                        </div>
+
+                        <button class="btn btn-large checkout-btn" onclick="proceedToCheckout()">Proceed to Checkout</button>
+                        <a href="coffee-selection.html" class="btn btn-secondary">Continue Shopping</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Save for Later Section -->
+            <section class="saved-items" style="display: none;">
+                <h2>Saved for Later</h2>
+                <div id="savedItems" class="saved-items-grid"></div>
+            </section>
+
+            <!-- Shipping Information -->
+            <section class="shipping-info">
+                <h2>Shipping & Delivery</h2>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h3>🚚 Free Shipping</h3>
+                        <p>On orders over $50 within the Continental US</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>📦 Quick Delivery</h3>
+                        <p>Most orders ship within 1-2 business days</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>🌍 Worldwide Shipping</h3>
+                        <p>International delivery available at checkout</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>🔄 Easy Returns</h3>
+                        <p>30-day return policy on all items</p>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About Bean Boutique</h3>
+                    <p>Your trusted source for premium coffee beans and brewing equipment since 2020.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="coffee-selection.html">Coffee Selection</a></li>
+                        <li><a href="brewing-equipment.html">Equipment</a></li>
+                        <li><a href="events-workshops.html">Events</a></li>
+                        <li><a href="special-offers.html">Special Offers</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Customer Service</h3>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Return Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Connect With Us</h3>
+                    <div class="social-links">
+                        <a href="#" target="_blank">Facebook</a>
+                        <a href="#" target="_blank">Instagram</a>
+                        <a href="#" target="_blank">Twitter</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Bean Boutique. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/shopping-cart.js"></script>
+</body>
+</html>

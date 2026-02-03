@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coffee Selection - Bean Boutique</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="container">
+        <div class="logo">
+          <img src="image/cafe.png" alt="cafe" />
+          <h1>Bean Boutique</h1>
+        </div>
+      </div>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+      <div class="container">
+        <button class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li>
+            <a href="coffee-selection.html" class="nav-link active"
+              >Coffee Selection</a
+            >
+          </li>
+          <li>
+            <a href="brewing-equipment.html" class="nav-link"
+              >Brewing Equipment</a
+            >
+          </li>
+          <li>
+            <a href="events-workshops.html" class="nav-link"
+              >Events & Workshops</a
+            >
+          </li>
+          <li>
+            <a href="special-offers.html" class="nav-link">Special Offers</a>
+          </li>
+          <li>
+            <a href="shopping-cart.html" class="nav-link cart-nav">
+              <span class="cart-icon-wrapper">
+                🛒
+                <span class="cart-badge"></span>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <div class="container">
+        <!-- Page Title -->
+        <section class="page-title">
+          <h1>Our Coffee Selection</h1>
+          <h2 id="typed"></h2>
+        </section>
+
+        <!-- Animated Search Functionality -->
+        <section class="search-section">
+          <div class="search-container">
+            <input
+              type="text"
+              id="coffeeSearch"
+              class="search-input"
+              placeholder="🔍 Search by name, origin, or flavor profile..."
+              autocomplete="off"
+            />
+            <div class="search-animation">
+              <span class="search-highlight"></span>
+            </div>
+          </div>
+
+          <!-- Filter Tags -->
+          <div class="filter-tags">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="single-origin">
+              Single Origin
+            </button>
+            <button class="filter-btn" data-filter="blend">Blends</button>
+            <button class="filter-btn" data-filter="light">Light Roast</button>
+            <button class="filter-btn" data-filter="medium">
+              Medium Roast
+            </button>
+            <button class="filter-btn" data-filter="dark">Dark Roast</button>
+          </div>
+
+          <!-- Search Results Counter -->
+          <div class="search-results-info">
+            Showing <span id="resultCount">12</span> of 12 coffees
+          </div>
+        </section>
+
+        <!-- Coffee Products Grid -->
+        <section class="coffee-grid">
+          <!-- Ethiopian Yirgacheffe -->
+          <div
+            class="coffee-card"
+            data-name="Ethiopian Yirgacheffe"
+            data-type="single-origin"
+            data-roast="light"
+          >
+            <div class="coffee-image">
+              <img
+                src="image/Ethiopian_Yirgacheffe.png"
+                alt="Ethiopian_Yirgacheffe"
+              />
+              <span class="roast-badge light">Light Roast</span>
+            </div>
+            <div class="coffee-content">
+              <h3>Ethiopian Yirgacheffe</h3>
+              <p class="origin">Single Origin - Ethiopia</p>
+              <p class="description">
+                Bright and vibrant with floral and fruity characteristics. A
+                classic African coffee with complex flavor layers.
+              </p>
+
+              <div class="tasting-notes">
+                <strong>Tasting Notes:</strong>
+                <ul>
+                  <li>🍓 Blueberry & Raspberry</li>
+                  <li>🌸 Floral, Tea-like</li>
+                  <li>🍋 Citrus Acidity</li>
+                </ul>
+              </div>
+
+              <div class="brewing-methods">
+                <strong>Best Brewing Methods:</strong>
+                <div class="method-tags">
+                  <span class="method-tag">Pour Over</span>
+                  <span class="method-tag">AeroPress</span>
+                  <span class="method-tag">Chemex</span>
+                  <span class="method-tag">French Press</span>
+                </div>
+              </div>
+
+              <div class="coffee-footer">
+                <span class="price">$14.99</span>
+                <button class="btn btn-small add-to-cart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Colombian Geisha -->
+          <div
+            class="coffee-card"
+            data-name="Colombian Geisha"
+            data-type="single-origin"
+            data-roast="medium"
+          >
+            <div class="coffee-image">
+              <img src="image/Colombian_Geisha.png" alt="Colombian Geisha" />
+              <span class="roast-badge medium">Medium Roast</span>
+            </div>
+            <div class="coffee-content">
+              <h3>Colombian Geisha</h3>
+              <p class="origin">Single Origin - Colombia</p>
+              <p class="description">
+                Smooth and balanced with chocolate undertones. A true specialty
+                coffee that's perfect for espresso lovers.
+              </p>
+
+              <div class="tasting-notes">
+                <strong>Tasting Notes:</strong>
+                <ul>
+                  <li>🍫 Dark Chocolate</li>
+                  <li>🌰 Hazelnut</li>
+                  <li>🍯 Caramel</li>
+                </ul>
+              </div>
+
+              <div class="brewing-methods">
+                <strong>Best Brewing Methods:</strong>
+                <div class="method-tags">
+                  <span class="method-tag">Espresso</span>
+                  <span class="method-tag">Pour Over</span>
+                  <span class="method-tag">French Press</span>
+                </div>
+              </div>
+
+              <div class="coffee-footer">
+                <span class="price">$16.99</span>
+                <button class="btn btn-small add-to-cart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kenyan AA -->
+          <div
+            class="coffee-card"
+            data-name="Kenyan AA"
+            data-type="single-origin"
+            data-roast="medium"
+          >
+            <div class="coffee-image">
+              <img src="image/Kenya_AA.png" alt="Kenyan AA" />
+              <span class="roast-badge medium">Medium Roast</span>
+            </div>
+            <div class="coffee-content">
+              <h3>Kenyan AA</h3>
+              <p class="origin">Single Origin - Kenya</p>
+              <p class="description">
+                Bold and complex with berry undertones. A true specialty coffee
+                with wine-like qualities.
+              </p>
+
+              <div class="tasting-notes">
+                <strong>Tasting Notes:</strong>
+                <ul>
+                  <li>🫐 Blackberry & Blueberry</li>
+                  <li>🍷 Wine-like</li>
+                  <li>🌿 Herbal</li>
+                </ul>
+              </div>
+
+              <div class="brewing-methods">
+                <strong>Best Brewing Methods:</strong>
+                <div class="method-tags">
+                  <span class="method-tag">Pour Over</span>
+                  <span class="method-tag">AeroPress</span>
+                  <span class="method-tag">Espresso</span>
+                </div>
+              </div>
+
+              <div class="coffee-footer">
+                <span class="price">$17.99</span>
+                <button class="btn btn-small add-to-cart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Brazilian Santos -->
+          <div
+            class="coffee-card"
+            data-name="Brazilian Santos"
+            data-type="single-origin"
+            data-roast="dark"
+          >
+            <div class="coffee-image">
+              <img src="image/Brazilian_Santos.png" alt="Brazilian Santos" />
+              <span class="roast-badge dark">Dark Roast</span>
+            </div>
+            <div class="coffee-content">
+              <h3>Brazilian Santos</h3>
+              <p class="origin">Single Origin - Brazil</p>
+              <p class="description">
+                Rich and full-bodied with low acidity. Perfect for morning brew
+                with smoky, bold flavors.
+              </p>
+
+              <div class="tasting-notes">
+                <strong>Tasting Notes:</strong>
+                <ul>
+                  <li>🔥 Smoky</li>
+                  <li>🍫 Cocoa & Espresso</li>
+                  <li>🌰 Nutty</li>
+                </ul>
+              </div>
+
+              <div class="brewing-methods">
+                <strong>Best Brewing Methods:</strong>
+                <div class="method-tags">
+                  <span class="method-tag">French Press</span>
+                  <span class="method-tag">Espresso</span>
+                  <span class="method-tag">Drip Coffee</span>
+                </div>
+              </div>
+
+              <div class="coffee-footer">
+                <span class="price">$13.99</span>
+                <button class="btn btn-small add-to-cart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Indonesian Sumatra -->
+          <div
+            class="coffee-card"
+            data-name="Indonesian Sumatra"
+            data-type="single-origin"
+            data-roast="dark"
+          >
+            <div class="coffee-image">
+              <img
+                src="image/Indonesian_Sumatra.png"
+                alt="Indonesian Sumatra"
+              />
+              <span class="roast-badge dark">Dark Roast</span>
+            </div>
+            <div class="coffee-content">
+              <h3>Indonesian Sumatra</h3>
+              <p class="origin">Single Origin - Indonesia</p>
+              <p class="description">
+                Earthy and full-bodied with herbal notes. A wet-processed coffee
+                with unique characteristics.
+              </p>
+
+              <div class="tasting-notes">
+                <strong>Tasting Notes:</strong>
+                <ul>
+                  <li>🌿 Earthy & Herbal</li>
+                  <li>🍵 Spiced</li>
+                  <li>🌳 Cedar & Tobacco</li>
+                </ul>
+              </div>
+
+              <div class="brewing-methods">
+                <strong>Best Brewing Methods:</strong>
+                <div class="method-tags">
+                  <span class="method-tag">French Press</span>
+                  <span class="method-tag">Moka Pot</span>
+                  <span class="method-tag">Espresso</span>
+                </div>
+              </div>
+
+              <div class="coffee-footer">
+                <span class="price">$15.99</span>
+                <button class="btn btn-small add-to-cart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Espresso Blend -->
+          <div
+            class="coffee-card"
+            data-name="House Espresso Blend"
+            data-type="blend"
+            data-roast="dark"
+          >
+            <div class="coffee-image">
+              <img
+                src="image/House_Espresso_Blend.png"
+                alt="House Espresso Blend"
+              />
+              <span class="roast-badge dark">Dark Roast</span>
+            </div>
+            <div class="coffee-content">
+              <h3>House Espresso Blend</h3>
+              <p class="origin">Blend - Carefully Curated</p>
+              <p class="description">
+                Our signature blend combining South American and African coffees
+                for the perfect espresso shot.
+              </p>
+
+              <div class="tasting-notes">
+                <strong>Tasting Notes:</strong>
+                <ul>
+                  <li>🍫 Dark Chocolate & Cocoa</li>
+                  <li>🌰 Almonds</li>
+                  <li>🔥 Bold & Intense</li>
+                </ul>
+              </div>
+
+              <div class="brewing-methods">
+                <strong>Best Brewing Methods:</strong>
+                <div class="method-tags">
+                  <span class="method-tag">Espresso</span>
+                  <span class="method-tag">Drip Coffee</span>
+                  <span class="method-tag">Moka Pot</span>
+                </div>
+              </div>
+
+              <div class="coffee-footer">
+                <span class="price">$12.99</span>
+                <button class="btn btn-small add-to-cart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Morning Brew Blend -->
+          <div
+            class="coffee-card"
+            data-name="Morning Brew Blend"
+            data-type="blend"
+            data-roast="medium"
+          >
+            <div class="coffee-image">
+              <img
+                src="image/Morning_Brew_Blend.png"
+                alt="Morning Brew Blend"
+              />
+              <span class="roast-badge medium">Medium Roast</span>
+            </div>
+            <div class="coffee-content">
+              <h3>Morning Brew Blend</h3>
+              <p class="origin">Blend - Perfectly Balanced</p>
+              <p class="description">
+                A versatile blend that shines in any brewing method. Great for
+                everyday enjoyment.
+              </p>
+
+              <div class="tasting-notes">
+                <strong>Tasting Notes:</strong>
+                <ul>
+                  <li>🍎 Fruit Forward</li>
+                  <li>🌰 Balanced Sweetness</li>
+                  <li>☕ Clean Finish</li>
+                </ul>
+              </div>
+
+              <div class="brewing-methods">
+                <strong>Best Brewing Methods:</strong>
+                <div class="method-tags">
+                  <span class="method-tag">Drip Coffee</span>
+                  <span class="method-tag">Pour Over</span>
+                  <span class="method-tag">Any Method</span>
+                </div>
+              </div>
+
+              <div class="coffee-footer">
+                <span class="price">$11.99</span>
+                <button class="btn btn-small add-to-cart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Costa Rican Tarrazú -->
+          <div
+            class="coffee-card"
+            data-name="Costa Rican Tarrazú"
+            data-type="single-origin"
+            data-roast="medium"
+          >
+            <div class="coffee-image">
+              <img
+                src="image/Costa_Rican_Tarrazú.png"
+                alt="Costa Rican Tarrazú"
+              />
+              <span class="roast-badge medium">Medium Roast</span>
+            </div>
+            <div class="coffee-content">
+              <h3>Costa Rican Tarrazú</h3>
+              <p class="origin">Single Origin - Costa Rica</p>
+              <p class="description">
+                Sweet and balanced with notes of citrus and dark chocolate. A
+                Central American treasure.
+              </p>
+
+              <div class="tasting-notes">
+                <strong>Tasting Notes:</strong>
+                <ul>
+                  <li>🍊 Citrus & Orange</li>
+                  <li>🍫 Dark Chocolate</li>
+                  <li>🍯 Brown Sugar</li>
+                </ul>
+              </div>
+
+              <div class="brewing-methods">
+                <strong>Best Brewing Methods:</strong>
+                <div class="method-tags">
+                  <span class="method-tag">Pour Over</span>
+                  <span class="method-tag">AeroPress</span>
+                  <span class="method-tag">French Press</span>
+                </div>
+              </div>
+
+              <div class="coffee-footer">
+                <span class="price">$15.99</span>
+                <button class="btn btn-small add-to-cart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Guatemalan Huehuetenango -->
+          <div
+            class="coffee-card"
+            data-name="Guatemalan Huehuetenango"
+            data-type="single-origin"
+            data-roast="light"
+          >
+            <div class="coffee-image">
+              <img
+                src="image/Guatemalan_Huehuetenango.png"
+                alt="Guatemalan Huehuetenango"
+              />
+              <span class="roast-badge light">Light Roast</span>
+            </div>
+            <div class="coffee-content">
+              <h3>Guatemalan Huehuetenango</h3>
+              <p class="origin">Single Origin - Guatemala</p>
+              <p class="description">
+                Bright and crisp with floral notes. Grown at high altitude for
+                exceptional quality.
+              </p>
+
+              <div class="tasting-notes">
+                <strong>Tasting Notes:</strong>
+                <ul>
+                  <li>🌸 Floral</li>
+                  <li>🍊 Citrus</li>
+                  <li>🍷 Wine-like Acidity</li>
+                </ul>
+              </div>
+
+              <div class="brewing-methods">
+                <strong>Best Brewing Methods:</strong>
+                <div class="method-tags">
+                  <span class="method-tag">Pour Over</span>
+                  <span class="method-tag">Chemex</span>
+                  <span class="method-tag">AeroPress</span>
+                </div>
+              </div>
+
+              <div class="coffee-footer">
+                <span class="price">$16.99</span>
+                <button class="btn btn-small add-to-cart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tanzanian Peaberry -->
+          <div
+            class="coffee-card"
+            data-name="Tanzanian Peaberry"
+            data-type="single-origin"
+            data-roast="medium"
+          >
+            <div class="coffee-image">
+              <img
+                src="image/Tanzanian_Peaberry.png"
+                alt="Tanzanian Peaberry"
+              />
+              <span class="roast-badge medium">Medium Roast</span>
+            </div>
+            <div class="coffee-content">
+              <h3>Tanzanian Peaberry</h3>
+              <p class="origin">Single Origin - Tanzania</p>
+              <p class="description">
+                Smooth with bright acidity and berry notes. The peaberry bean
+                creates a distinctive flavor profile.
+              </p>
+
+              <div class="tasting-notes">
+                <strong>Tasting Notes:</strong>
+                <ul>
+                  <li>🫐 Blueberry & Boysenberry</li>
+                  <li>🍋 Lemon Zest</li>
+                  <li>🌰 Almond</li>
+                </ul>
+              </div>
+
+              <div class="brewing-methods">
+                <strong>Best Brewing Methods:</strong>
+                <div class="method-tags">
+                  <span class="method-tag">Pour Over</span>
+                  <span class="method-tag">Espresso</span>
+                  <span class="method-tag">AeroPress</span>
+                </div>
+              </div>
+
+              <div class="coffee-footer">
+                <span class="price">$18.99</span>
+                <button class="btn btn-small add-to-cart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Decaf Dream Blend -->
+          <div
+            class="coffee-card"
+            data-name="Decaf Dream Blend"
+            data-type="blend"
+            data-roast="medium"
+          >
+            <div class="coffee-image">
+              <img src="image/Decaf_Dream_Blend.png" alt="Decaf Dream Blend" />
+              <span class="roast-badge medium">Medium Roast</span>
+            </div>
+            <div class="coffee-content">
+              <h3>Decaf Dream Blend</h3>
+              <p class="origin">Blend - Naturally Decaffeinated</p>
+              <p class="description">
+                Full-flavored decaf that doesn't compromise on taste. Perfect
+                for evening enjoyment.
+              </p>
+
+              <div class="tasting-notes">
+                <strong>Tasting Notes:</strong>
+                <ul>
+                  <li>☕ Rich & Smooth</li>
+                  <li>🍫 Chocolate Notes</li>
+                  <li>🌰 Nutty Finish</li>
+                </ul>
+              </div>
+
+              <div class="brewing-methods">
+                <strong>Best Brewing Methods:</strong>
+                <div class="method-tags">
+                  <span class="method-tag">Drip Coffee</span>
+                  <span class="method-tag">Pour Over</span>
+                  <span class="method-tag">French Press</span>
+                </div>
+              </div>
+
+              <div class="coffee-footer">
+                <span class="price">$13.99</span>
+                <button class="btn btn-small add-to-cart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Seasonal Reserve -->
+          <div
+            class="coffee-card"
+            data-name="Seasonal Reserve"
+            data-type="single-origin"
+            data-roast="light"
+          >
+            <div class="coffee-image">
+              <img src="image/Seasonal_Reserve.png" alt="Seasonal Reserve" />
+              <span class="roast-badge light">Light Roast</span>
+            </div>
+            <div class="coffee-content">
+              <h3>Seasonal Reserve</h3>
+              <p class="origin">Single Origin - Rotating Selection</p>
+              <p class="description">
+                Limited edition exclusive! Changes seasonally. Contact us for
+                current selection and details.
+              </p>
+
+              <div class="tasting-notes">
+                <strong>Tasting Notes:</strong>
+                <ul>
+                  <li>✨ Exclusive & Limited</li>
+                  <li>🌍 Single Origin</li>
+                  <li>🎁 Premium Quality</li>
+                </ul>
+              </div>
+
+              <div class="brewing-methods">
+                <strong>Best Brewing Methods:</strong>
+                <div class="method-tags">
+                  <span class="method-tag">Pour Over</span>
+                  <span class="method-tag">Chemex</span>
+                  <span class="method-tag">Your Favorite</span>
+                </div>
+              </div>
+
+              <div class="coffee-footer">
+                <span class="price">$19.99</span>
+                <button class="btn btn-small add-to-cart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- PLUGIN 1: Coffee Flavor Wheel Widget -->
+        <section class="plugin-section">
+          <h2>Coffee Flavor Wheel Explorer</h2>
+          <div class="flavor-wheel-container">
+            <div class="flavor-wheel">
+              <div class="wheel-center">Flavors</div>
+              <div class="flavor-segment" data-flavor="fruit">🍓 Fruit</div>
+              <div class="flavor-segment" data-flavor="chocolate">
+                🍫 Chocolate
+              </div>
+              <div class="flavor-segment" data-flavor="nuts">🌰 Nuts</div>
+              <div class="flavor-segment" data-flavor="floral">🌸 Floral</div>
+              <div class="flavor-segment" data-flavor="spice">🌶️ Spice</div>
+              <div class="flavor-segment" data-flavor="earth">🌿 Earthy</div>
+            </div>
+            <div class="flavor-description">
+              <p>
+                Click on a flavor profile to explore coffees with those
+                characteristics!
+              </p>
+              <p id="flavorInfo">Select a flavor to learn more about it</p>
+            </div>
+          </div>
+        </section>
+
+        <div class="weather">
+          <h3>Today’s Weather</h3>
+          <p id="weatherText">Loading...</p>
+          <div id="coffeeRecommendation" class="coffee-recommendation">
+            <!-- Coffee suggestion will appear here -->
+          </div>
+        </div>
+
+        <!-- PLUGIN 2: Coffee Subscription Preview Widget -->
+        <section class="plugin-section">
+          <h2>Monthly Coffee Club</h2>
+          <div class="subscription-preview">
+            <div class="subscription-card featured">
+              <h3>Monthly Subscription</h3>
+              <p class="sub-price">$35/month</p>
+              <ul class="sub-features">
+                <li>✓ 2 lbs of coffee monthly</li>
+                <li>✓ Exclusive single-origin access</li>
+                <li>✓ Free shipping worldwide</li>
+                <li>✓ 10% discount on add-ons</li>
+                <li>✓ Cancel anytime</li>
+              </ul>
+              <a href="special-offers.html" class="btn">Learn More</a>
+            </div>
+            <div class="subscription-card">
+              <h3>3-Month Plan</h3>
+              <p class="sub-price">$99 (Save $6)</p>
+              <p class="save-badge">SAVE 5%</p>
+              <ul class="sub-features">
+                <li>✓ 6 lbs of coffee total</li>
+                <li>✓ Premium selections</li>
+                <li>✓ Free shipping</li>
+                <li>✓ Tasting guide included</li>
+              </ul>
+              <a href="special-offers.html" class="btn">Subscribe Now</a>
+            </div>
+            <div class="subscription-card">
+              <h3>Annual Plan</h3>
+              <p class="sub-price">$378 (Save $42)</p>
+              <p class="save-badge">SAVE 10%</p>
+              <ul class="sub-features">
+                <li>✓ 24 lbs annually</li>
+                <li>✓ VIP roaster access</li>
+                <li>✓ Priority shipping</li>
+                <li>✓ Exclusive events</li>
+              </ul>
+              <a href="special-offers.html" class="btn">Go Premium</a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>About Bean Boutique</h3>
+            <p>
+              Your trusted source for premium coffee beans and brewing equipment
+              since 2020.
+            </p>
+          </div>
+
+          <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="coffee-selection.html">Coffee Selection</a></li>
+              <li><a href="brewing-equipment.html">Equipment</a></li>
+              <li><a href="events-workshops.html">Events</a></li>
+              <li><a href="special-offers.html">Special Offers</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-section">
+            <h3>Connect With Us</h3>
+            <div class="social-links">
+              <a href="#" target="_blank">Facebook</a>
+              <a href="#" target="_blank">Instagram</a>
+              <a href="#" target="_blank">Twitter</a>
+            </div>
+          </div>
+
+          <div class="footer-section">
+            <h3>Coffee Resources</h3>
+            <ul>
+              <li><a href="#">Brewing Guide</a></li>
+              <li><a href="#">Coffee Origins</a></li>
+              <li><a href="#">FAQ</a></li>
+              <li><a href="#">Contact Us</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>
+            &copy; 2026 Bean Boutique. All rights reserved. |
+            <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a>
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/coffee-selection.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+    <script>
+      var typed = new Typed("#typed", {
+        strings: ["Freshly Brewed ☕", "Happiness ❤️", "Coffee Essentials 🌍"],
+        typeSpeed: 70,
+        backSpeed: 40,
+        backDelay: 1000,
+        loop: true,
+      });
+    </script>
+
+    <script>
+      const API_KEY = "4c2bdb727a61afcfd57e5e0c61ea14aa";
+      const CITY = "Bangkok";
+
+      const el = document.getElementById("weatherText");
+      el.textContent = "Loading...";
+
+      fetch(
+        `https://api.openweathermap.org/data/2.5/weather?q=${encodeURIComponent(
+          CITY
+        )}&units=metric&appid=${API_KEY}`
+      )
+        .then((res) => res.json())
+        .then((data) => {
+          // Show API errors clearly
+          if (!data || Number(data.cod) !== 200) {
+            el.textContent = `OpenWeather error: ${data?.cod} - ${data?.message}`;
+            console.log("Full response:", data);
+            return;
+          }
+
+          let condition = data.weather[0].main;
+          if (condition === "Clear") condition = "Sunny";
+
+          const temp = Math.round(data.main.temp);
+          el.textContent = `${CITY}: ${condition}, ${temp}°C`;
+
+          const recEl = document.getElementById("coffeeRecommendation");
+          let recommendation = "";
+          switch (condition) {
+            case "Sunny":
+              recommendation =
+                "☀️ <strong>Try a Cold Brew!</strong> Refreshing and perfect for sunny days.";
+              break;
+            case "Rain":
+            case "Drizzle":
+              recommendation =
+                "🌧️ <strong>Enjoy a Hot Latte!</strong> Cozy up with something warm.";
+              break;
+            case "Clouds":
+              recommendation =
+                "☁️ <strong>Go for a Medium Roast Pour Over!</strong> Smooth and comforting.";
+              break;
+            case "Snow":
+              recommendation =
+                "❄️ <strong>Warm up with a Mocha!</strong> Chocolatey and rich.";
+              break;
+            case "Thunderstorm":
+              recommendation =
+                "⛈️ <strong>Espresso Shot!</strong> Bold flavor for stormy weather.";
+              break;
+            default:
+              recommendation =
+                "☕ <strong>Any brew suits today!</strong> Explore our selection!";
+          }
+          recEl.innerHTML = `<span class="emoji">${recommendation}</span>`;
+        })
+        .catch((err) => {
+          el.textContent = `Fetch failed: ${err.message}`;
+          console.log("Fetch error:", err);
+        });
+    </script>
+  </body>
+</html>

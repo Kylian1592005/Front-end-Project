@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brewing Equipment - Bean Boutique</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="image/cafe.png" alt="cafe"> 
+                <h1>Bean Boutique</h1>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="coffee-selection.html" class="nav-link">Coffee Selection</a></li>
+                <li><a href="brewing-equipment.html" class="nav-link active">Brewing Equipment</a></li>
+                <li><a href="events-workshops.html" class="nav-link">Events & Workshops</a></li>
+                <li><a href="special-offers.html" class="nav-link">Special Offers</a></li>
+                <li><a href="shopping-cart.html" class="nav-link cart-nav">
+                  <span class="cart-icon-wrapper">
+                    🛒
+                    <span class="cart-badge"></span>
+                  </span>
+                </a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Page Title -->
+            <section class="page-title">
+                <h1>Brewing Equipment</h1>
+                <p>Premium tools and equipment to perfect your coffee brewing at home</p>
+            </section>
+
+            <!-- Equipment Categories -->
+            <section class="equipment-section">
+                <h2>Essential Brewing Tools</h2>
+                <div class="equipment-category">
+                    <h3>Grinders</h3>
+                    <div class="equipment-grid">
+                        <!-- Burr Grinder -->
+                        <div class="equipment-item">
+                            <img src="image/Burr_Grinder.png" alt="Burr Grinder">
+                            <div class="equipment-details">
+                                <h4>Premium Burr Grinder</h4>
+                                <p class="price">$129.99</p>
+                                <p class="description">Professional-grade burr grinder with 40 grind settings from espresso-fine to French press coarse.</p>
+                                
+                                <div class="equipment-specs">
+                                    <strong>Specifications:</strong>
+                                    <ul>
+                                        <li>Conical burr mechanism</li>
+                                        <li>40 adjustable grind settings</li>
+                                        <li>Bean hopper capacity: 1 lb</li>
+                                        <li>Grinding time: 30-60 seconds per shot</li>
+                                    </ul>
+                                </div>
+
+                                <div class="usage-tips">
+                                    <strong>Usage Tips:</strong>
+                                    <ul>
+                                        <li>Use finer settings for espresso</li>
+                                        <li>Medium settings for pour over</li>
+                                        <li>Coarser settings for French press</li>
+                                        <li>Grind right before brewing for freshness</li>
+                                    </ul>
+                                </div>
+
+                                <button class="btn btn-small">Add to Cart</button>
+                            </div>
+                        </div>
+
+                        <!-- Hand Grinder -->
+                        <div class="equipment-item">
+                            <img src="image/Hand_Grinder.png" alt="Hand Grinder">
+                            <div class="equipment-details">
+                                <h4>Manual Hand Grinder</h4>
+                                <p class="price">$39.99</p>
+                                <p class="description">Portable manual grinder perfect for travel. Produces consistent grounds with full control.</p>
+                                
+                                <div class="equipment-specs">
+                                    <strong>Specifications:</strong>
+                                    <ul>
+                                        <li>Ceramic burrs</li>
+                                        <li>15 grind settings</li>
+                                        <li>Capacity: 30g beans</li>
+                                        <li>Portable & lightweight</li>
+                                    </ul>
+                                </div>
+
+                                <div class="usage-tips">
+                                    <strong>Usage Tips:</strong>
+                                    <ul>
+                                        <li>Perfect for travel and camping</li>
+                                        <li>Takes 2-3 minutes to grind</li>
+                                        <li>Great for cold brew prep</li>
+                                        <li>Easy to clean and maintain</li>
+                                    </ul>
+                                </div>
+
+                                <button class="btn btn-small">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="equipment-category">
+                    <h3>Brewers & Kettles</h3>
+                    <div class="equipment-grid">
+                        <!-- French Press -->
+                        <div class="equipment-item">
+                            <img src="image/French_Press.png" alt="French Press">
+                            <div class="equipment-details">
+                                <h4>Classic French Press</h4>
+                                <p class="price">$34.99</p>
+                                <p class="description">Borosilicate glass 34oz French press for full-bodied, rich coffee. Perfect for 2-4 cups.</p>
+                                
+                                <div class="equipment-specs">
+                                    <strong>Specifications:</strong>
+                                    <ul>
+                                        <li>34oz (1 liter) capacity</li>
+                                        <li>Borosilicate glass</li>
+                                        <li>Stainless steel frame</li>
+                                        <li>Double micro-filter system</li>
+                                    </ul>
+                                </div>
+
+                                <div class="usage-tips">
+                                    <strong>Usage Tips:</strong>
+                                    <ul>
+                                        <li>Use coarse grind coffee</li>
+                                        <li>Water temp: 195-205°F</li>
+                                        <li>Steep for 4 minutes</li>
+                                        <li>Stir before pressing down slowly</li>
+                                    </ul>
+                                </div>
+
+                                <button class="btn btn-small">Add to Cart</button>
+                            </div>
+                        </div>
+
+                        <!-- Pour Over -->
+                        <div class="equipment-item">
+                            <img src="image/Pour_Over_Dripper.png" alt="Pour Over Dripper">
+                            <div class="equipment-details">
+                                <h4>Ceramic Pour Over Dripper</h4>
+                                <p class="price">$24.99</p>
+                                <p class="description">Beautiful ceramic V60 dripper with excellent heat retention. Produces clean, bright coffee.</p>
+                                
+                                <div class="equipment-specs">
+                                    <strong>Specifications:</strong>
+                                    <ul>
+                                        <li>Ceramic material</li>
+                                        <li>V60 cone design</li>
+                                        <li>Fits standard mugs</li>
+                                        <li>Includes 100 filters</li>
+                                    </ul>
+                                </div>
+
+                                <div class="usage-tips">
+                                    <strong>Usage Tips:</strong>
+                                    <ul>
+                                        <li>Use medium-fine grind</li>
+                                        <li>Water temp: 195-205°F</li>
+                                        <li>Pour in circular motions</li>
+                                        <li>Total brew time: 3-4 minutes</li>
+                                    </ul>
+                                </div>
+
+                                <button class="btn btn-small">Add to Cart</button>
+                            </div>
+                        </div>
+
+                        <!-- Gooseneck Kettle -->
+                        <div class="equipment-item">
+                            <img src="image/Gooseneck_Kettle.png" alt="Gooseneck Kettle">
+                            <div class="equipment-details">
+                                <h4>Electric Gooseneck Kettle</h4>
+                                <p class="price">$79.99</p>
+                                <p class="description">Variable temperature control electric kettle with precision gooseneck spout for perfect pour over brewing.</p>
+                                
+                                <div class="equipment-specs">
+                                    <strong>Specifications:</strong>
+                                    <ul>
+                                        <li>1.2L capacity</li>
+                                        <li>Temperature range: 140-212°F</li>
+                                        <li>Digital display</li>
+                                        <li>60-minute keep warm function</li>
+                                    </ul>
+                                </div>
+
+                                <div class="usage-tips">
+                                    <strong>Usage Tips:</strong>
+                                    <ul>
+                                        <li>Set temp based on coffee type</li>
+                                        <li>Light roasts: 205-212°F</li>
+                                        <li>Dark roasts: 195-200°F</li>
+                                        <li>Keep warm setting perfect for multiple brews</li>
+                                    </ul>
+                                </div>
+
+                                <button class="btn btn-small">Add to Cart</button>
+                            </div>
+                        </div>
+
+                        <!-- Espresso Machine -->
+                        <div class="equipment-item">
+                            <img src="image/Espresso_Machine.png" alt="Espresso Machine">
+                            <div class="equipment-details">
+                                <h4>Semi-Automatic Espresso Machine</h4>
+                                <p class="price">$299.99</p>
+                                <p class="description">Professional-quality espresso machine with 15-bar pump pressure. Perfect for home baristas.</p>
+                                
+                                <div class="equipment-specs">
+                                    <strong>Specifications:</strong>
+                                    <ul>
+                                        <li>15-bar pump pressure</li>
+                                        <li>Double/single portafilter</li>
+                                        <li>Built-in steam wand</li>
+                                        <li>Water tank: 1.5L</li>
+                                    </ul>
+                                </div>
+
+                                <div class="usage-tips">
+                                    <strong>Usage Tips:</strong>
+                                    <ul>
+                                        <li>Use fine grind espresso</li>
+                                        <li>Tamp grounds firmly</li>
+                                        <li>Pull shot in 25-30 seconds</li>
+                                        <li>Steam milk immediately after</li>
+                                    </ul>
+                                </div>
+
+                                <button class="btn btn-small">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="equipment-category">
+                    <h3>Accessories</h3>
+                    <div class="equipment-grid">
+                        <!-- Coffee Scale -->
+                        <div class="equipment-item">
+                            <img src="image/Coffee_Scale.png" alt="Coffee Scale">
+                            <div class="equipment-details">
+                                <h4>Digital Coffee Scale</h4>
+                                <p class="price">$49.99</p>
+                                <p class="description">Precision scale with integrated timer. Essential for consistent brewing and perfect ratios.</p>
+                                
+                                <div class="equipment-specs">
+                                    <strong>Specifications:</strong>
+                                    <ul>
+                                        <li>0.1g accuracy</li>
+                                        <li>2kg max capacity</li>
+                                        <li>Built-in timer</li>
+                                        <li>Waterproof surface</li>
+                                    </ul>
+                                </div>
+
+                                <div class="usage-tips">
+                                    <strong>Usage Tips:</strong>
+                                    <ul>
+                                        <li>Standard ratio: 1:16 coffee to water</li>
+                                        <li>Weigh dry grounds for accuracy</li>
+                                        <li>Timer helps perfect brew time</li>
+                                        <li>Clean after each use</li>
+                                    </ul>
+                                </div>
+
+                                <button class="btn btn-small">Add to Cart</button>
+                            </div>
+                        </div>
+
+                        <!-- Milk Frother -->
+                        <div class="equipment-item">
+                            <img src="image/Milk_Frother.png" alt="Milk Frother">
+                            <div class="equipment-details">
+                                <h4>Electric Milk Frother</h4>
+                                <p class="price">$44.99</p>
+                                <p class="description">Automatic milk frother with two settings: hot foam and hot milk. Perfect for cappuccinos and lattes.</p>
+                                
+                                <div class="equipment-specs">
+                                    <strong>Specifications:</strong>
+                                    <ul>
+                                        <li>250ml capacity</li>
+                                        <li>Auto shutoff</li>
+                                        <li>Non-stick coating</li>
+                                        <li>Heats and froths simultaneously</li>
+                                    </ul>
+                                </div>
+
+                                <div class="usage-tips">
+                                    <strong>Usage Tips:</strong>
+                                    <ul>
+                                        <li>Use cold milk for best foam</li>
+                                        <li>Fill to max line only</li>
+                                        <li>Use whole milk for creamier foam</li>
+                                        <li>Clean immediately after use</li>
+                                    </ul>
+                                </div>
+
+                                <button class="btn btn-small">Add to Cart</button>
+                            </div>
+                        </div>
+
+                        <!-- Coffee Filters -->
+                        <div class="equipment-item">
+                            <img src="image/Coffee_Filters.png" alt="Coffee Filters">
+                            <div class="equipment-details">
+                                <h4>Reusable Metal Filters</h4>
+                                <p class="price">$14.99</p>
+                                <p class="description">Durable stainless steel mesh filters. Eco-friendly alternative to paper filters with rich body coffee.</p>
+                                
+                                <div class="equipment-specs">
+                                    <strong>Specifications:</strong>
+                                    <ul>
+                                        <li>Pack of 3 filters</li>
+                                        <li>Fits most brewers</li>
+                                        <li>Stainless steel mesh</li>
+                                        <li>Dishwasher safe</li>
+                                    </ul>
+                                </div>
+
+                                <div class="usage-tips">
+                                    <strong>Usage Tips:</strong>
+                                    <ul>
+                                        <li>Rinse before each use</li>
+                                        <li>Allows oils through (richer taste)</li>
+                                        <li>Reusable - saves money long-term</li>
+                                        <li>Eco-friendly brewing option</li>
+                                    </ul>
+                                </div>
+
+                                <button class="btn btn-small">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Brewing Guide Section -->
+            <section class="brewing-guide">
+                <h2>Brewing Method Comparison</h2>
+                <div class="comparison-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Method</th>
+                                <th>Grind Size</th>
+                                <th>Water Temp</th>
+                                <th>Brew Time</th>
+                                <th>Flavor Profile</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>French Press</td>
+                                <td>Coarse</td>
+                                <td>195-205°F</td>
+                                <td>4 min</td>
+                                <td>Full-bodied, Rich</td>
+                            </tr>
+                            <tr>
+                                <td>Pour Over</td>
+                                <td>Medium-Fine</td>
+                                <td>195-205°F</td>
+                                <td>3-4 min</td>
+                                <td>Clean, Bright</td>
+                            </tr>
+                            <tr>
+                                <td>Espresso</td>
+                                <td>Fine</td>
+                                <td>200-205°F</td>
+                                <td>25-30 sec</td>
+                                <td>Bold, Concentrated</td>
+                            </tr>
+                            <tr>
+                                <td>AeroPress</td>
+                                <td>Medium-Fine</td>
+                                <td>175-205°F</td>
+                                <td>1-3 min</td>
+                                <td>Smooth, Versatile</td>
+                            </tr>
+                            <tr>
+                                <td>Cold Brew</td>
+                                <td>Coarse</td>
+                                <td>Room Temp</td>
+                                <td>12-24 hrs</td>
+                                <td>Smooth, Sweet</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About Bean Boutique</h3>
+                    <p>Your trusted source for premium coffee beans and brewing equipment since 2020.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="coffee-selection.html">Coffee Selection</a></li>
+                        <li><a href="brewing-equipment.html">Equipment</a></li>
+                        <li><a href="events-workshops.html">Events</a></li>
+                        <li><a href="special-offers.html">Special Offers</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Connect With Us</h3>
+                    <div class="social-links">
+                        <a href="#" target="_blank">Facebook</a>
+                        <a href="#" target="_blank">Instagram</a>
+                        <a href="#" target="_blank">Twitter</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Equipment Support</h3>
+                    <ul>
+                        <li><a href="#">Brewing Guide</a></li>
+                        <li><a href="#">Care & Maintenance</a></li>
+                        <li><a href="#">Troubleshooting</a></li>
+                        <li><a href="#">Warranty Info</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Bean Boutique. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/brewing-equipment.js"></script>
+</body>
+</html>
